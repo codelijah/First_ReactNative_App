@@ -25,7 +25,7 @@ export default function HomeScreen() {
 
       {/* Profile Card */}
       <ThemedView style={styles.card}>
-        <ThemedText type="subtitle">My Profile</ThemedText>
+        <ThemedText type="subtitle">🎓 My Profile</ThemedText>
 
         <View style={styles.infoRow}>
           <ThemedText type="defaultSemiBold">Full Name: </ThemedText>
@@ -85,7 +85,11 @@ const styles = StyleSheet.create({
     flexDirection: "row",
     flexWrap: "wrap",
   },
-  skillBadge: {
-    paddingVertical: 4,
+  reactLogo: {
+    height: 178,
+    width: 290,
+    bottom: 0,
+    left: 0,
+    position: "absolute",
   },
 });
